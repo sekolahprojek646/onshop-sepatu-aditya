@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShoeAura — Olshop Sepatu</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #fafafa;
+            color: #333;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #ffffffcc;
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 400;
+        }
+
+        nav a:hover {
+            color: #000;
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: url('https://i.imgur.com/4Q2x6YY.jpeg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding-left: 80px;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .hero-text p {
+            color: #eee;
+            max-width: 400px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background: #111;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        /* Products */
+        .products {
+            padding: 120px 80px;
+        }
+
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+        }
+
+        .price {
+            color: #666;
+            font-weight: 500;
+        }
+
+        .btn {
+            background: #111;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #fff;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">ShoeAura</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Produk</a>
+            <a href="#">Tentang</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Step Into Your Style</h1>
+            <p>Koleksi sepatu premium dengan sentuhan minimalis dan aesthetic.</p>
+            <button>Belanja Sekarang</button>
+        </div>
+    </section>
+
+    <!-- Product section -->
+    <section class="products">
+        <h2>Koleksi Terbaru</h2>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="adidas Haren Vol_ 9 “Cyber Metallic” Releases Spring 2025.jpg" alt="sepatu 1">
+                <h3>AirFlex Runner</h3>
+                <p class="price">Rp 499.000</p>
+                <button class="btn">Beli</button>
+          </div>
+
+            <div class="product-card">
+                <img src="KD17 Basketball Shoes.jpg" alt="sepatu 2">
+                <h3>Neo Street</h3>
+                <p class="price">Rp 559.000</p>
+                <button class="btn">Beli</button>
+          </div>
+
+            <div class="product-card">
+                <img src="SHAI 001.jpg" alt="sepatu 3">
+                <h3>Classic Court</h3>
+                <p class="price">Rp 449.000</p>
+                <button class="btn">Beli</button>
+          </div>
+        </div>
+
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <p>© 2025 ShoeAura. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
